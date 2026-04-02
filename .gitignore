@@ -1,0 +1,12 @@
+# Dependency
+**/node_modules
+**/dist
+**/.next
+
+# Environment & Secrets
+**/.env
+**/.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
